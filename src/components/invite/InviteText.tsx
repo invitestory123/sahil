@@ -1,4 +1,5 @@
 const garland = "https://media.invitestory.in/rajwada-royale-alt/src/assets/garland.png";
+import mkBhatia from "@/assets/mk-bhatia.jpg";
 import { invitation } from "@/config/invitation";
 import { Reveal } from "./Reveal";
 
@@ -17,6 +18,23 @@ export function InviteText() {
         className="mx-auto mb-8 w-full max-w-sm opacity-90"
       />
       <Reveal className="mx-auto max-w-lg text-center">
+        <div className="mb-8 flex flex-col items-center">
+          <div className="border-gold/60 bg-paper rounded-full border-2 p-1 shadow-[0_14px_34px_-16px_var(--shadow-gold)]">
+            <img
+              src={mkBhatia}
+              alt="MK Bhatia"
+              width={400}
+              height={400}
+              loading="lazy"
+              className="size-28 rounded-full object-cover object-top sm:size-32"
+            />
+          </div>
+          <p className="font-display text-maroon mt-3 text-base tracking-wide sm:text-lg">
+            With MK Bhatia’s Blessings
+          </p>
+          <div className="via-gold/50 mt-4 h-px w-28 bg-gradient-to-r from-transparent to-transparent" />
+        </div>
+
         <p className="font-body text-ink/80 text-sm leading-7">{families.groomSide.parents}</p>
         <p className="font-body text-ink/60 mt-2 text-xs leading-6 italic">{families.groomSide.line}</p>
         <p className="font-script text-maroon mt-3 text-3xl">{couple.groom}</p>

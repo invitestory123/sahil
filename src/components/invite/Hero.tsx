@@ -53,20 +53,20 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="font-kicker text-gold text-[0.62rem] tracking-[0.45em] uppercase"
+            className="font-kicker text-ink text-[0.68rem] font-medium tracking-[0.22em] uppercase sm:text-xs"
           >
-            Together with their families · You are invited
+            Join us in celebrating the wedding of
           </motion.p>
 
           <motion.h1
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7, duration: 1, ease: [0.22, 1, 0.36, 1] }}
-            className="font-script text-maroon mt-4 text-[2.7rem] leading-[1.05] sm:text-6xl"
+            className="font-display text-maroon mt-4 text-[2rem] leading-tight tracking-[0.08em] whitespace-nowrap uppercase sm:text-5xl"
           >
-            {invitation.couple.groom}
-            <span className="font-display text-gold mx-2 text-3xl sm:text-4xl">&</span>
-            {invitation.couple.bride}
+            SAHIL
+            <span className="font-display text-gold mx-2.5 text-2xl sm:mx-3 sm:text-4xl">&amp;</span>
+            LINH
           </motion.h1>
 
           <motion.div
@@ -80,30 +80,22 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.15, duration: 0.8 }}
-            className="mt-5 flex items-center justify-center gap-3 sm:gap-4"
+            className="mt-5 flex items-center justify-center gap-3 whitespace-nowrap sm:gap-4"
           >
-            <span className="font-kicker text-ink/70 text-[0.66rem] tracking-[0.3em] uppercase">
+            <span className="font-kicker text-ink/80 text-[0.66rem] font-medium tracking-[0.26em] uppercase">
               January
             </span>
-            <span className="border-gold/50 font-display text-maroon border-x px-3 sm:px-4 text-3xl sm:text-4xl">
-              15 & 16
+            <span className="border-gold/60 font-display text-maroon border-x px-3 text-xl whitespace-nowrap sm:px-4 sm:text-2xl">
+              15th &amp; 16th
             </span>
-            <span className="font-kicker text-ink/70 text-[0.66rem] tracking-[0.3em] uppercase">
+            <span className="font-kicker text-ink/80 text-[0.66rem] font-medium tracking-[0.26em] uppercase">
               2027
             </span>
           </motion.div>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.3, duration: 0.8 }}
-            className="font-body text-ink/65 mt-2 text-xs tracking-[0.2em] uppercase"
-          >
-            Club Florence · Gurugram
-          </motion.p>
 
           <motion.img
             src={couple}
-            alt={`Wedding portrait of ${invitation.couple.groom} and ${invitation.couple.bride}`}
+            alt={`Illustrated wedding portrait of ${invitation.couple.groom} and ${invitation.couple.bride}`}
             width={912}
             height={1200}
             style={{ y: coupleY }}

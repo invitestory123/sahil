@@ -2,13 +2,13 @@
  * SINGLE SOURCE OF TRUTH FOR THIS INVITATION.
  */
 
-const storyOne = "https://media.invitestory.in/rajwada-royale-alt/src/assets/story-1.jpg";
-const storyTwo = "https://media.invitestory.in/rajwada-royale-alt/src/assets/story-2.jpg";
-const storyThree = "https://media.invitestory.in/rajwada-royale-alt/src/assets/story-3.jpg";
-const galleryOne = "https://media.invitestory.in/rajwada-royale-alt/src/assets/gallery-1.jpg";
-const galleryTwo = "https://media.invitestory.in/rajwada-royale-alt/src/assets/gallery-2.jpg";
-const galleryThree = "https://media.invitestory.in/rajwada-royale-alt/src/assets/gallery-3.jpg";
-const galleryFour = "https://media.invitestory.in/rajwada-royale-alt/src/assets/gallery-4.jpg";
+import storyOne from "@/assets/story-1.jpg";
+import storyTwo from "@/assets/story-2.jpg";
+import storyThree from "@/assets/story-3.jpg";
+import galleryOne from "@/assets/gallery-1.jpg";
+import galleryTwo from "@/assets/gallery-2.jpg";
+import galleryThree from "@/assets/gallery-3.jpg";
+import galleryFour from "@/assets/gallery-4.jpg";
 
 export type InviteEvent = {
   key: string;
@@ -44,35 +44,35 @@ export const invitation = {
 
   families: {
     groomSide: {
-      parents: "Mr. & Mrs. Bhatia",
+      parents: "Mr Anil and Poonam Bhatia",
       line: "request the pleasure of your company to celebrate the wedding of their beloved son",
     },
     brideSide: {
-      parents: "Mr. & Mrs. Kieu",
+      parents: "Mrs. Ngoc Tran",
       line: "together with the family of their beloved daughter",
     },
   },
 
   invitationNote:
-    "Hello baccha party! With the love and blessings of our families, we invite you to share in the joy and celebrations of our wedding. Your presence, laughter, and warm blessings mean the world to us as we begin this beautiful new journey together.",
+    "Two days of laughter, love, and celebration await. Come ready to dance, feast, and make memories with us! Your presence and warm blessings would mean the world to us as we begin this beautiful new journey together.",
 
   story: [
     {
-      year: "2022",
+      year: "2020",
       title: "When Two Worlds Met",
-      text: "From across cultures and borders, one conversation turned into an inseparable friendship.",
+      text: "From across cultures and borders, one Project Management team assignment turned into an inseparable friendship.",
       image: storyOne,
-    },
-    {
-      year: "2024",
-      title: "Falling in Love",
-      text: "Countless shared laughs, travels, and unforgettable memories made it crystal clear.",
-      image: storyTwo,
     },
     {
       year: "2026",
       title: "The Yes & Forever",
-      text: "Surrounded by loved ones, a promise made for a lifetime of love and togetherness.",
+      text: "A ring, joyful tears and promise made for a lifetime of love and togetherness.",
+      image: storyTwo,
+    },
+    {
+      year: "2026",
+      title: "Roka",
+      text: "Two families, one house full of blessings, and enough sweets to feed the entire street.",
       image: storyThree,
     },
   ],
@@ -145,11 +145,10 @@ export const invitation = {
   },
 
   gallery: [
-    { src: "/couple.jpg", alt: "Sahil Bhatia & Linh Kieu" },
-    { src: galleryOne, alt: "Mehndi night with henna and marigolds" },
-    { src: galleryTwo, alt: "Cocktail and dance floor celebration" },
-    { src: galleryThree, alt: "Decorated wedding mandap at golden hour" },
+    { src: galleryOne, alt: "Mehndi ceremony with henna and marigolds" },
+    { src: galleryTwo, alt: "Cocktail and dance floor celebration with dhol" },
     { src: galleryFour, alt: "Baraat procession with dhol players" },
+    { src: galleryThree, alt: "Decorated wedding mandap at golden hour" },
   ],
 
   closing: {
@@ -157,10 +156,7 @@ export const invitation = {
     signOff: "With warm hearts and gratitude,",
   },
 
-  contacts: [
-    { name: "Sahil Bhatia (Groom)", phone: "+919876543210" },
-    { name: "Linh Kieu (Bride)", phone: "+919812345678" },
-  ],
+  contacts: [],
 } as const;
 
 export type Invitation = typeof invitation;
