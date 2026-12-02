@@ -19,14 +19,14 @@ export function InviteText() {
       />
       <Reveal className="mx-auto max-w-lg text-center">
         <div className="mb-8 flex flex-col items-center">
-          <div className="border-gold/60 bg-paper rounded-full border-2 p-1 shadow-[0_14px_34px_-16px_var(--shadow-gold)]">
+          <div className="border-gold/60 bg-paper overflow-hidden rounded-2xl border-2 p-1.5 shadow-[0_14px_34px_-16px_var(--shadow-gold)]">
             <img
               src={mkBhatia}
               alt="MK Bhatia"
-              width={400}
-              height={400}
+              width={480}
+              height={726}
               loading="lazy"
-              className="size-28 rounded-full object-cover object-top sm:size-32"
+              className="aspect-[2/3] w-36 rounded-xl object-cover object-center sm:w-44"
             />
           </div>
           <p className="font-display text-maroon mt-3 text-base tracking-wide sm:text-lg">

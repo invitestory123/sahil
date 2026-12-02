@@ -62,18 +62,21 @@ export const invitation = {
       title: "When Two Worlds Met",
       text: "From across cultures and borders, one Project Management team assignment turned into an inseparable friendship.",
       image: storyOne,
+      imagePosition: "50% 8%",
     },
     {
       year: "2026",
       title: "The Yes & Forever",
       text: "A ring, joyful tears and promise made for a lifetime of love and togetherness.",
       image: storyTwo,
+      imagePosition: "50% 35%",
     },
     {
       year: "2026",
       title: "Roka",
       text: "Two families, one house full of blessings, and enough sweets to feed the entire street.",
       image: storyThree,
+      imagePosition: "50% 25%",
     },
   ],
 
