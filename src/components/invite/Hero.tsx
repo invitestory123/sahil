@@ -95,9 +95,9 @@ export function Hero() {
 
           <motion.img
             src={couple}
-            alt={`Illustrated wedding portrait of ${invitation.couple.groom} and ${invitation.couple.bride}`}
-            width={912}
-            height={1200}
+            alt={`Wedding portrait of ${invitation.couple.groom} and ${invitation.couple.bride}`}
+            width={807}
+            height={1024}
             style={{ y: coupleY }}
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
