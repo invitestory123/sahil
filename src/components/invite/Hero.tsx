@@ -55,7 +55,7 @@ export function Hero() {
             transition={{ delay: 0.5, duration: 0.8 }}
             className="font-kicker text-ink text-[0.68rem] font-medium tracking-[0.22em] uppercase sm:text-xs"
           >
-            Join us in celebrating the wedding of
+            Celebrating The Wedding of
           </motion.p>
 
           <motion.h1

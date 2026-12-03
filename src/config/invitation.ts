@@ -36,10 +36,10 @@ export const invitation = {
   /** The main muhurat — powers the countdown and the primary calendar button */
   mainEvent: {
     title: "Sahil & Linh — Wedding Ceremony (Baraat & Phere)",
-    startsAt: "2027-01-16T16:00:00+05:30",
+    startsAt: "2027-01-16T15:00:00+05:30",
     durationMinutes: 180,
     dateLabel: "Saturday, 16 January 2027",
-    timeLabel: "4:00 PM onwards",
+    timeLabel: "3:00 PM onwards",
   },
 
   families: {
@@ -117,13 +117,13 @@ export const invitation = {
     {
       key: "wedding",
       name: "Baraat & Phere",
-      startsAt: "2027-01-16T16:00:00+05:30",
+      startsAt: "2027-01-16T15:00:00+05:30",
       durationMinutes: 180,
       venue: "Club Florence",
       address: "BLOCK-E, Sushant Lok 2, Sector 56, Gurugram",
       dressCode: "Traditional Royal Formals",
       dressCodeColor: "#C9A84C",
-      note: "4:00 PM onwards · The grand Baraat procession followed by sacred wedding pheras.",
+      note: "3:00 PM onwards · The grand Baraat procession followed by sacred wedding pheras.",
     },
     {
       key: "dinner",
