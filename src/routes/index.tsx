@@ -71,9 +71,9 @@ function InvitationPage() {
         <Countdown />
         <InviteText />
         <Story />
+        <Gallery />
         <Events />
         <Venue />
-        <Gallery />
       </main>
       <FooterBlessing />
     </div>
