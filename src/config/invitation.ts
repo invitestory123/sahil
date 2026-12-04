@@ -7,8 +7,9 @@ import storyTwo from "@/assets/story-2.jpg";
 import storyThree from "@/assets/story-3.jpg";
 import galleryOne from "@/assets/gallery-1.jpg";
 import galleryTwo from "@/assets/gallery-2.jpg";
-import galleryThree from "@/assets/gallery-3.jpg";
+import galleryHaldi from "@/assets/gallery-haldi.jpg";
 import galleryFour from "@/assets/gallery-4.jpg";
+import galleryDinner from "@/assets/gallery-dinner.jpg";
 
 export type InviteEvent = {
   key: string;
@@ -148,10 +149,31 @@ export const invitation = {
   },
 
   gallery: [
-    { src: galleryOne, alt: "Mehndi ceremony with henna and marigolds" },
-    { src: galleryTwo, alt: "Cocktail and dance floor celebration with dhol" },
-    { src: galleryFour, alt: "Baraat procession with dhol players" },
-    { src: galleryThree, alt: "Decorated wedding mandap at golden hour" },
+    {
+      src: galleryOne,
+      alt: "Mehndi ceremony with henna and marigolds",
+      eventKey: "mehndi",
+    },
+    {
+      src: galleryTwo,
+      alt: "Cocktail and dance floor celebration with dhol",
+      eventKey: "cocktail",
+    },
+    {
+      src: galleryHaldi,
+      alt: "Haldi ceremony with turmeric and marigolds",
+      eventKey: "haldi",
+    },
+    {
+      src: galleryFour,
+      alt: "Baraat procession with dhol players",
+      eventKey: "wedding",
+    },
+    {
+      src: galleryDinner,
+      alt: "Candlelit wedding dinner celebration",
+      eventKey: "dinner",
+    },
   ],
 
   closing: {

@@ -9,7 +9,6 @@ import { Hero } from "@/components/invite/Hero";
 import { Countdown } from "@/components/invite/Countdown";
 import { InviteText } from "@/components/invite/InviteText";
 import { Story } from "@/components/invite/Story";
-import { Events } from "@/components/invite/Events";
 import { Venue } from "@/components/invite/Venue";
 import { Gallery } from "@/components/invite/Gallery";
 import { FooterBlessing } from "@/components/invite/FooterBlessing";
@@ -72,7 +71,6 @@ function InvitationPage() {
         <InviteText />
         <Story />
         <Gallery />
-        <Events />
         <Venue />
       </main>
       <FooterBlessing />
