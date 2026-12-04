@@ -14,8 +14,9 @@ import { Gallery } from "@/components/invite/Gallery";
 import { FooterBlessing } from "@/components/invite/FooterBlessing";
 import { invitation } from "@/config/invitation";
 
-const title = `${invitation.couple.groom} & ${invitation.couple.bride} — Wedding Invitation`;
-const description = `Join us on 15 & 16 January 2027 at ${invitation.venue.name}, Gurugram to celebrate the wedding of ${invitation.couple.groom} & ${invitation.couple.bride}. Schedule, venue map, and countdown inside.`;
+const title = "Sahil & Linh’s - Wedding Invitation";
+const description =
+  "Come join us for two days of fun, laughter and love as we begin our new chapter in life!";
 
 export const Route = createFileRoute("/")({
   head: () => ({

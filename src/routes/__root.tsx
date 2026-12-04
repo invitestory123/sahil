@@ -75,29 +75,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sahil Bhatia & Linh Kieu — Wedding Invitation" },
+      { title: "Sahil & Linh’s - Wedding Invitation" },
       {
         name: "description",
         content:
-          "Wedding celebration of Sahil Bhatia & Linh Kieu on 15–16 January 2027 at Club Florence, Gurugram. Join us for Mehndi, Cocktail, Haldi, Baraat, Phere & Dinner!",
+          "Come join us for two days of fun, laughter and love as we begin our new chapter in life!",
       },
       { name: "author", content: "InviteStory" },
-      { property: "og:title", content: "Sahil Bhatia & Linh Kieu — Wedding Invitation" },
+      { property: "og:title", content: "Sahil & Linh’s - Wedding Invitation" },
       {
         property: "og:description",
         content:
-          "Wedding celebration of Sahil Bhatia & Linh Kieu on 15–16 January 2027 at Club Florence, Gurugram. Join us for Mehndi, Cocktail, Haldi, Baraat, Phere & Dinner!",
+          "Come join us for two days of fun, laughter and love as we begin our new chapter in life!",
       },
       { property: "og:type", content: "website" },
       { property: "og:image", content: "/og-image.png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Sahil Bhatia & Linh Kieu — Wedding Invitation" },
+      { name: "twitter:title", content: "Sahil & Linh’s - Wedding Invitation" },
       {
         name: "twitter:description",
         content:
-          "Wedding celebration of Sahil Bhatia & Linh Kieu on 15–16 January 2027 at Club Florence, Gurugram. Join us for Mehndi, Cocktail, Haldi, Baraat, Phere & Dinner!",
+          "Come join us for two days of fun, laughter and love as we begin our new chapter in life!",
       },
       { name: "twitter:image", content: "/og-image.png" },
       { name: "twitter:site", content: "@invitestory.in" },
