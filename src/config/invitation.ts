@@ -3,12 +3,14 @@
  */
 
 import storyOne from "@/assets/story-1.jpg";
+import story2024 from "@/assets/story-2024.jpg";
 import storyTwo from "@/assets/story-2.jpg";
 import storyThree from "@/assets/story-3.jpg";
 import galleryOne from "@/assets/gallery-1.jpg";
 import galleryTwo from "@/assets/gallery-2.jpg";
 import galleryHaldi from "@/assets/gallery-haldi.jpg";
 import galleryFour from "@/assets/gallery-4.jpg";
+import galleryPhere from "@/assets/gallery-phere.jpg";
 import galleryDinner from "@/assets/gallery-dinner.jpg";
 
 export type InviteEvent = {
@@ -38,7 +40,7 @@ export const invitation = {
   mainEvent: {
     title: "Sahil & Linh — Wedding Ceremony (Baraat & Phere)",
     startsAt: "2027-01-16T15:00:00+05:30",
-    durationMinutes: 180,
+    durationMinutes: 240,
     dateLabel: "Saturday, 16 January 2027",
     timeLabel: "3:00 PM onwards",
   },
@@ -64,6 +66,13 @@ export const invitation = {
       text: "From across cultures and borders, one Project Management team assignment turned into an inseparable friendship.",
       image: storyOne,
       imagePosition: "50% 8%",
+    },
+    {
+      year: "2024",
+      title: "First Visit to India",
+      text: "Linh's first visit to India. Diwali that year was more explosive and memorable for the entire family.",
+      image: story2024,
+      imagePosition: "50% 15%",
     },
     {
       year: "2026",
@@ -116,15 +125,26 @@ export const invitation = {
       note: "10:30 AM onwards · A splash of turmeric, joyful vibes, and warm blessings.",
     },
     {
-      key: "wedding",
-      name: "Baraat & Phere",
+      key: "baraat",
+      name: "Baraat",
       startsAt: "2027-01-16T15:00:00+05:30",
-      durationMinutes: 180,
+      durationMinutes: 60,
       venue: "Club Florence",
       address: "BLOCK-E, Sushant Lok 2, Sector 56, Gurugram",
       dressCode: "Traditional Royal Formals",
       dressCodeColor: "#C9A84C",
-      note: "3:00 PM onwards · The grand Baraat procession followed by sacred wedding pheras.",
+      note: "3:00 PM onwards · The grand Baraat procession with dhol, music, and joyous dancing.",
+    },
+    {
+      key: "phere",
+      name: "Phere",
+      startsAt: "2027-01-16T16:00:00+05:30",
+      durationMinutes: 150,
+      venue: "Club Florence",
+      address: "BLOCK-E, Sushant Lok 2, Sector 56, Gurugram",
+      dressCode: "Traditional Royal Formals",
+      dressCodeColor: "#991B1B",
+      note: "4:00 PM onwards · Sacred wedding pheras around the holy fire under the mandap.",
     },
     {
       key: "dinner",
@@ -153,31 +173,42 @@ export const invitation = {
       src: galleryOne,
       alt: "Mehndi ceremony with henna and marigolds",
       eventKey: "mehndi",
+      objectPosition: "50% 25%",
     },
     {
       src: galleryTwo,
       alt: "Cocktail and dance floor celebration with dhol",
       eventKey: "cocktail",
+      objectPosition: "50% 50%",
     },
     {
       src: galleryHaldi,
-      alt: "Haldi ceremony with turmeric and marigolds",
+      alt: "Haldi ceremony with Sahil and Linh in yellow attire",
       eventKey: "haldi",
+      objectPosition: "50% 25%",
     },
     {
       src: galleryFour,
       alt: "Baraat procession with dhol players",
-      eventKey: "wedding",
+      eventKey: "baraat",
+      objectPosition: "50% 25%",
+    },
+    {
+      src: galleryPhere,
+      alt: "Sahil and Linh taking sacred Phere under the mandap",
+      eventKey: "phere",
+      objectPosition: "50% 28%",
     },
     {
       src: galleryDinner,
       alt: "Candlelit wedding dinner celebration",
       eventKey: "dinner",
+      objectPosition: "50% 35%",
     },
   ],
 
   closing: {
-    blessing: "Two souls, two cultures, and a lifetime of shared dreams starting with you in the room.",
+    blessing: "Two souls, two cultures, and a lifetime of shared dreams beginning with your presence.",
     signOff: "With warm hearts and gratitude,",
   },
 

@@ -48,12 +48,11 @@ export function FooterBlessing() {
   return (
     <footer ref={ref} className="relative isolate overflow-hidden pt-20">
       <div className="relative z-10 mx-auto max-w-md px-6 text-center">
-        <p className="font-script text-maroon text-4xl">{invitation.couple.monogram}</p>
-        <p className="font-body text-ink/75 mt-4 text-sm leading-7">{invitation.closing.blessing}</p>
-        <p className="font-kicker text-gold mt-6 text-[0.6rem] tracking-[0.34em] uppercase">
+        <p className="font-body text-ink text-sm leading-7 font-medium">{invitation.closing.blessing}</p>
+        <p className="font-kicker text-maroon mt-6 text-[0.65rem] font-medium tracking-[0.28em] uppercase">
           {invitation.closing.signOff}
         </p>
-        <p className="font-display text-maroon mt-1 text-lg">
+        <p className="font-display text-maroon mt-2 text-lg sm:text-right">
           {invitation.couple.groom} &amp; {invitation.couple.bride}
         </p>
 

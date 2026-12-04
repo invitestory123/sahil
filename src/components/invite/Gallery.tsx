@@ -38,6 +38,7 @@ export function Gallery() {
                   width={1024}
                   height={1024}
                   loading="lazy"
+                  style={{ objectPosition: photo.objectPosition ?? "50% 30%" }}
                   className="aspect-square w-full object-cover"
                 />
               </button>
