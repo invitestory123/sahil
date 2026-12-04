@@ -4,6 +4,7 @@
 
 import storyOne from "@/assets/story-1.jpg";
 import story2024 from "@/assets/story-2024.jpg";
+import story2025 from "@/assets/story-2025.jpg";
 import storyTwo from "@/assets/story-2.jpg";
 import storyThree from "@/assets/story-3.jpg";
 import galleryOne from "@/assets/gallery-1.jpg";
@@ -73,6 +74,13 @@ export const invitation = {
       text: "Linh's first visit to India. Diwali that year was more explosive and memorable for the entire family.",
       image: story2024,
       imagePosition: "50% 15%",
+    },
+    {
+      year: "2025",
+      title: "First Visit to Vietnam",
+      text: "Sahil's first visit to Vietnam. Had the best time with her entire family and celebrated her brother's wedding.",
+      image: story2025,
+      imagePosition: "50% 45%",
     },
     {
       year: "2026",
