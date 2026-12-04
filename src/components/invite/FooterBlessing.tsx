@@ -79,7 +79,7 @@ export function FooterBlessing() {
                 rows={3}
                 value={responseText}
                 onChange={(e) => setResponseText(e.target.value)}
-                placeholder="Write your RSVP or wishes for Sahil & Linh..."
+                placeholder="Pen your wishes for the happy couple..."
                 aria-label="Your response"
                 className="border-gold/35 bg-paper text-ink placeholder:text-ink/45 focus:border-gold focus:ring-gold/30 w-full resize-none rounded-2xl border px-4 py-3 text-sm outline-none focus:ring-2"
               />
